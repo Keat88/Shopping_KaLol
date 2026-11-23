@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shopping LOL — curated fashion, accessories and lifestyle essentials for modern everyday living." />
+    <meta name="theme-color" content="#f7f6f3" />
+    <title>Shopping LOL — Modern Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" /></noscript>
+    <script>
+      try {
+        document.documentElement.classList.add("js");
+        if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");
+        if (localStorage.getItem("language") === "km") {
+          document.documentElement.lang = "km";
+          document.documentElement.classList.add("lang-km");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("js");
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
