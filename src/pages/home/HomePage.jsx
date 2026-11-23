@@ -1,6 +1,6 @@
 ﻿import { Link } from "react-router-dom";
 import { ArrowRight, Truck, ShieldCheck, RefreshCw, Sparkles } from "lucide-react";
-import ProductGrid from "../../components/Products/ProductGrid";
+import ProductGrid from "../../components/products/ProductGrid";
 import SectionHeading from "../../components/common/SectionHeading";
 import Reveal from "../../components/common/Reveal";
 import { products, categories, testimonials } from "../../data/products";

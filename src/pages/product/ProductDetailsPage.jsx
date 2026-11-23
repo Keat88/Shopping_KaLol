@@ -5,7 +5,7 @@ import Breadcrumb from "../../components/common/Breadcrumb";
 import Rating from "../../components/common/Rating";
 import PriceDisplay from "../../components/common/PriceDisplay";
 import QuantitySelector from "../../components/common/QuantitySelector";
-import ProductGrid from "../../components/Products/ProductGrid";
+import ProductGrid from "../../components/products/ProductGrid";
 import { products } from "../../data/products";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";

@@ -1,7 +1,7 @@
 ﻿import { useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import { SlidersHorizontal, X, ChevronDown } from "lucide-react";
-import ProductGrid from "../../components/Products/ProductGrid";
+import ProductGrid from "../../components/products/ProductGrid";
 import { products, categories, brands } from "../../data/products";
 import { useLanguage } from "../../i18n/LanguageContext";
 import { categoryKey } from "../../i18n";

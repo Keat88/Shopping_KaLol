@@ -3,7 +3,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import CartDrawer from "../cart/CartDrawer";
-import QuickViewModal from "../Products/QuickViewModal";
+import QuickViewModal from "../products/QuickViewModal";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 function ScrollToTop() {

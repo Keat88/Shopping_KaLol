@@ -1,7 +1,7 @@
 import { useSearchParams, Link } from "react-router-dom";
 import { useMemo } from "react";
 import Breadcrumb from "../../components/common/Breadcrumb";
-import ProductGrid from "../../components/Products/ProductGrid";
+import ProductGrid from "../../components/products/ProductGrid";
 import { products } from "../../data/products";
 import { useLanguage } from "../../i18n/LanguageContext";
 
